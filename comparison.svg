@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 205" width="860" height="205" role="img">
+<title>Lokoja | Major roads intersecting positive GIRI cells, 100-year layer (km)</title>
+<rect width="100%" height="100%" rx="10" fill="#f2f7fa"/>
+<g font-family="Arial, sans-serif" fill="#10304b" font-size="16">
+<text x="22" y="34" font-size="18" font-weight="bold">Lokoja | Major roads intersecting positive GIRI cells, 100-year layer (km)</text>
+<text x="22" y="76">Historical</text>
+<rect x="262" y="60" width="209.047" height="21" rx="3" fill="#146c73"/>
+<text x="831" y="76" text-anchor="end" font-weight="bold">14.24</text>
+<text x="22" y="117">SSP1-2.6</text>
+<rect x="262" y="101" width="430.135" height="21" rx="3" fill="#265487"/>
+<text x="831" y="117" text-anchor="end" font-weight="bold">29.29</text>
+<text x="22" y="158">SSP5-8.5</text>
+<rect x="262" y="142" width="486.000" height="21" rx="3" fill="#146c73"/>
+<text x="831" y="158" text-anchor="end" font-weight="bold">33.10</text>
+</g></svg>
